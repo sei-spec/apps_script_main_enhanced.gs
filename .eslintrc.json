@@ -1,0 +1,11 @@
+{
+  "env": {
+    "es2021": true,
+    "googleappsscript/googleappsscript": true
+  },
+  "extends": ["eslint:recommended"],
+  "plugins": ["googleappsscript"],
+  "rules": {
+    "no-unused-vars": ["error", { "argsIgnorePattern": "^e$", "varsIgnorePattern": "^(onFormSubmit|mainTest)$" }]
+  }
+}
