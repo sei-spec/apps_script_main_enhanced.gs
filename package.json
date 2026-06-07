@@ -1,0 +1,23 @@
+{
+  "name": "ketsuin-kakunin-gas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local development tooling for the 欠員確認 Google Apps Script project",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "lint": "eslint apps_script_main_enhanced.gs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "npm run validate && npm run lint && npm run test",
+    "demo": "node scripts/hello-world.mjs",
+    "clasp:login": "clasp login",
+    "clasp:push": "clasp push",
+    "clasp:pull": "clasp pull",
+    "clasp:open": "clasp open"
+  },
+  "devDependencies": {
+    "@google/clasp": "^2.5.0",
+    "@types/google-apps-script": "^1.0.99",
+    "eslint": "^8.57.1",
+    "eslint-plugin-googleappsscript": "^1.0.4"
+  }
+}
