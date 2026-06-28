@@ -1,0 +1,32 @@
+# Secrets & credentials — never commit (see AI_CODING_SECURITY_POLICY.md)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*_rsa
+*_rsa.pub
+id_rsa
+id_ed25519
+credentials.json
+client_secret*.json
+service-account*.json
+
+# Sensitive data exports
+*.csv
+*.sql
+*.dump
+dump.rdb
+
+# Google Apps Script / clasp local config
+.clasp.json
+.clasprc.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+node_modules/
